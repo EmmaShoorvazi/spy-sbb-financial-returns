@@ -39,12 +39,36 @@ The original LightSBB-M implementation is maintained separately in the sibling d
 - [x] Clone original repository
 - [x] Set up Python 3.11 virtual environment
 - [x] Initialize personal Git repository
-- [ ] Review dependencies and experiment code
-- [ ] Download and validate SPY returns
-- [ ] Reproduce the synthetic benchmark
-- [ ] Run financial return experiments
-- [ ] Analyze tail behavior and learned volatility
-- [ ] Document findings and limitations
+- [x] Review dependencies and experiment code
+- [x] Download and validate SPY returns
+- [x] Reproduce the synthetic benchmark
+- [x] Run financial return experiments
+- [x] Analyze tail behavior and learned volatility
+- [x] Document findings and limitations
 
 ## Status
-Initial setup. No empirical results have been validated yet.
+Initial setup. No empirical results have been validated yet. Done!
+Initial SPY experiment completed and documented. Robustness testing and financial calibration remain future work.
+
+
+## Initial Experimental Findings — December 1, 2026
+
+The first experiment compared classical Schrödinger Bridge (SB) with Schrödinger–Bass Bridges (SBB) using 6,767 standardized SPY daily log returns from January 2000 through November 2026.
+
+**Key findings:**
+
+- SBB with beta=100 achieved W2 = 0.059, compared with 0.127 for SB, a 53.5% reduction.
+- SBB beta=100 produced excess kurtosis of 9.364, closer to the empirical value of 11.489 than SB's 5.049.
+- SB achieved the lowest KS statistic (0.010), indicating that performance improvements depend on the evaluation metric.
+- The learned SBB volatility varies across states, providing a preliminary motivation for research on option-implied local volatility.
+- Beta=10 exhibited fitting difficulties and requires further investigation.
+
+These are preliminary in-sample results from one random seed.
+
+**Detailed report:** [Experiment 01 — Initial Results](docs/02_initial_results.md)
+
+**Figures:**
+
+- [Tail fit and Q–Q analysis](docs/figures/fig_tails.png)
+- [Learned state-dependent volatility](docs/figures/fig_sigma.png)
+
