@@ -7,7 +7,11 @@ Investigate whether Schrödinger–Bass Bridges (SBB) can improve the modeling o
 A longer-term objective is to study the financial interpretation of the learned state-dependent volatility and its relationship to option-implied local volatility.
 
 ## Reference Paper
-Alouadi et al. (2026), *LightSBB-M: Bridging Schrödinger and Bass for Generative Diffusion Modeling*.
+Alouadi, A., Henry-Labordère, P., Loeper, G., Mazhar, O., Pham, H., and Touzi, N. (2026).
+*LightSBB-M: Bridging Schrödinger and Bass for Generative Diffusion Modeling.*
+arXiv:2601.19312.
+
+**Paper:** https://arxiv.org/abs/2601.19312
 
 Official implementation:
 https://github.com/alexouadi/LightSBB-M
