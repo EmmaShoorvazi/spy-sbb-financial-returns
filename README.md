@@ -47,7 +47,6 @@ The original LightSBB-M implementation is maintained separately in the sibling d
 - [x] Document findings and limitations
 
 ## Status
-Initial setup. No empirical results have been validated yet. Done!
 Initial SPY experiment completed and documented. Robustness testing and financial calibration remain future work.
 
 
